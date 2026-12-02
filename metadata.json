@@ -1,0 +1,6 @@
+{
+  "name": "LedgerStock",
+  "description": "Business Inventory Management & Point-of-Sale System with immutable stock ledger, RBAC, purchasing, and COGS reporting.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
